@@ -1,0 +1,29 @@
+#consultar
+type Query {
+
+	findPaisById(paisId: String) : Pais,
+    findAllPaises : [Pais]
+
+    
+}
+
+#insertar
+type Mutation {
+	createPais(inputPais: InputPais): Pais
+	deletePaisPorId(paisId: String): String
+}
+
+#modelos
+type Pais {
+    id: ID,
+    pais: String,
+    capital: String,
+    codigo: String
+}
+
+input InputPais {
+    pais: String,
+    capital: String,
+    codigo: String
+}
+
